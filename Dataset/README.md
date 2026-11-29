@@ -1,32 +1,23 @@
-# Dataset Information
+# Dataset
 
-## Source
+This folder contains the CSV files used for the Customer Retention Analysis project.
 
-The data used for this project comes from the **Olist Brazilian E-Commerce Public Dataset**, available on Kaggle.
+The data is based on the [Olist Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), covering orders made between 2016 and 2018.
 
-[View and download the dataset on Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+## Using the Data
 
-## About the Dataset
+The CSV files can be imported into SQLite using DB Browser for SQLite or another SQLite-compatible tool.
 
-The dataset contains anonymised e-commerce records from Olist, a Brazilian online marketplace. It covers transactions between 2016 and 2018 and provides information about customers, orders, payments, products and deliveries.
+To recreate the database:
 
-## Tables Used
+1. Create a new SQLite database.
+2. Import each CSV file as a separate table.
+3. Keep the original filenames and use the corresponding table names.
+4. Check that the column names match those referenced in the SQL script.
+5. Open the SQL script in the `SQL` folder and run the queries.
 
-The following tables were used in the analysis:
+## Note
 
-| Table | Description |
-|---|---|
-| Customers | Customer details and unique customer identifiers |
-| Orders | Order information, status and purchase and delivery dates |
-| Payments | Payment methods and payment values |
-| Order Items | Products purchased, prices and freight values |
-| Products | Product details and category identifiers |
-| Product Category Translation | English translations of product categories |
+Some files contain cleaned or prepared versions of the original Olist tables. These were used to make the analysis easier and more consistent.
 
-## Data Preparation
-
-The relevant datasets were inspected, cleaned and prepared using SQL in SQLite before being imported into Power BI.
-
-The `customer_unique_id` field was used to identify individual customers across multiple purchases.
-
-**Note:** The original dataset is available through the Kaggle link above. The SQL preparation script used for this project is available in the `SQL` folder.
+The original dataset is available through the Kaggle link above.
