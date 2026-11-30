@@ -91,3 +91,10 @@ The project gave me practical experience using SQL, Power BI and DAX to prepare 
 **Project Type:** Data Analytics / Business Intelligence  
 **Dataset Period:** 2016–2018  
 **Tools:** SQL (SQLite), Power BI and DAX
+
+---
+
+## Author
+
+Olawale Idris  
+Data Analyst | Business Intelligence
